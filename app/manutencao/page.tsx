@@ -60,7 +60,7 @@ export default function Manutencao() {
             </a>
 
             <a
-              href="mailto:adminlabarinformatica@gmail.com"
+              href="mailto:labarinformatica@gmail.com"
               className="
                 rounded-xl
                 border
@@ -118,7 +118,7 @@ export default function Manutencao() {
             </p>
 
             <p className="mt-4 text-slate-400">
-              adminlabarinformatica@gmail.com
+              labarinformatica@gmail.com
             </p>
 
           </div>
