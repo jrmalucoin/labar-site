@@ -42,7 +42,7 @@ export default function FinalCTA() {
             </a>
 
             <a
-              href="mailto:adminlabarinformatica@gmail.com"
+              href="mailto:jrlabarinformatica@gmail.com"
               className="
                 rounded-xl
                 border

@@ -17,7 +17,7 @@ export default function Contact() {
           </p>
 
           <p className="mb-4">
-            adminlabarinformatica@gmail.com
+            jrlabarinformatica@gmail.com
           </p>
 
           <p className="mb-8">
