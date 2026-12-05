@@ -8,6 +8,7 @@ export default function Header() {
 
           <h1 className="font-bold text-xl text-slate-900 dark:text-white">
             LABAR INFORMÁTICA
+            Sucesso em Soluções
           </h1>
 
           <p className="text-xs text-white">
