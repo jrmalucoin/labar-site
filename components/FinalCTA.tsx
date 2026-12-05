@@ -19,7 +19,7 @@ export default function FinalCTA() {
           </h2>
 
           <p className="mt-6 max-w-2xl mx-auto text-lg text-blue-100">
-            Descubra como Inteligência Artificial,
+            Descubra como a Inteligência Artificial,
             WhatsApp e automações podem reduzir custos,
             aumentar produtividade e melhorar seus resultados.
           </p>
@@ -42,7 +42,7 @@ export default function FinalCTA() {
             </a>
 
             <a
-              href="mailto:jrlabarinformatica@gmail.com"
+              href="mailto:labarinformatica@gmail.com"
               className="
                 rounded-xl
                 border

@@ -5,7 +5,7 @@ export default function Footer() {
       <div className="container-custom text-center">
 
         <p>
-          © 2026 Labar Informática
+          © 2027 Labar Informática
         </p>
 
         <p className="text-sm text-slate-500 mt-2">

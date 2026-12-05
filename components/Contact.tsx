@@ -9,7 +9,7 @@ export default function Contact() {
         <div className="text-center">
 
           <h2 className="text-4xl text-slate-700 dark:text-slate-300">
-            Entre em Contato com a Labar Informática
+            Entre em Contato
           </h2>
 
           <p className="mb-4">
